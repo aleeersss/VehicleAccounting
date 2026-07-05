@@ -1,0 +1,50 @@
+[
+    {
+        "brand": "Tesla",
+        "id": 1,
+        "model": "Model S",
+        "type": "Автомобиль",
+        "weight": 2100,
+        "year": 2023
+    },
+    {
+        "brand": "Yamaha",
+        "id": 2,
+        "model": "242X",
+        "type": "Катер",
+        "weight": 1800,
+        "year": 2022
+    },
+    {
+        "brand": "Boeing",
+        "id": 3,
+        "model": "787 Dreamliner",
+        "type": "Самолет",
+        "weight": 120000,
+        "year": 2021
+    },
+    {
+        "brand": "SpaceX",
+        "id": 4,
+        "model": "Starship",
+        "type": "Космический корабль",
+        "weight": 150000,
+        "year": 2024
+    },
+    {
+        "brand": "Harley-Davidson",
+        "id": 5,
+        "model": "Fat Boy",
+        "type": "Мотоцикл",
+        "weight": 350,
+        "year": 2022
+    },
+    {
+        "brand": "Trek",
+        "id": 6,
+        "model": "Domane SLR",
+        "type": "Велосипед",
+        "weight": 8,
+        "year": 2023
+    }
+]
